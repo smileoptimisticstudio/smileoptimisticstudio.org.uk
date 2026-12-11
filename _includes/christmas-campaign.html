@@ -226,6 +226,46 @@
 
   </div>
 </section>
+  <script>
+(function () {
+  const start = Date.UTC(2026, 11, 11);
+  const today = new Date();
+  const day = Date.UTC(
+    today.getUTCFullYear(),
+    today.getUTCMonth(),
+    today.getUTCDate()
+  );
+
+  const elapsed = Math.max(
+    0, Math.floor((day - start) / 86400000)
+  );
+
+  const increments = [3, 5, 7];
+  let total = 5;
+
+  for (let i = 0; i < elapsed && total < 100; i++) {
+    total = Math.min(100, total + increments[i % 3]);
+  }
+
+  const counter = document.querySelector(
+    '.x-impact-counter .x-counter-digits'
+  );
+
+  if (!counter) return;
+
+  const digits = String(total).padStart(6, '0');
+
+  counter.querySelectorAll('.x-digit span')
+    .forEach(function (span, i) {
+      span.textContent = digits[i];
+    });
+
+  counter.setAttribute(
+    'aria-label',
+    total + ' already funded Hospital Joy Toolkits showcased'
+  );
+})();
+</script>
 <section class="x-section" aria-labelledby="partner-enquiries">
  <div class="x-eyebrow">For hospitals, hospices and family-support teams</div>
  <h2 id="partner-enquiries">Help us reach more children.</h2>
