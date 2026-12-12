@@ -6,10 +6,10 @@ place: Trafford
 kind: Professional engagement
 description: "Presenting the Hospital Joy Toolkit and building connections within Trafford’s mental health community."
 intro: "On 24 November 2026, Smile Optimistic Studio CIC took part in a Trafford Mental Health Collaborative meeting, bringing the emotional needs of children undergoing long-term medical treatment into a wider conversation about mental health and wellbeing."
-image: /assets/2026-11-24-trafford-mental-health-collaborative-group.webp
+image: /assets/2026-11-24-trafford-mental-health-collaborative-group.webp.jpg
 image_alt: "Participants at the Trafford Mental Health Collaborative meeting on 24 November 2026"
 gallery:
-  - src: /assets/2026-11-24-trafford-mental-health-collaborative-sos.webp
+   - src: /assets/2026-11-24-trafford-mental-health-collaborative-sos.webp.jpg
     alt: "Smile Optimistic Studio CIC at the Trafford Mental Health Collaborative meeting, alongside the studio’s Hospital Joy Toolkit banner"
 ---
 
