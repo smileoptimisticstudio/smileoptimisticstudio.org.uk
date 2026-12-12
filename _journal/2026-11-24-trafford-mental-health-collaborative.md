@@ -9,7 +9,7 @@ intro: "On 24 November 2026, Smile Optimistic Studio CIC took part in a Trafford
 image: /assets/2026-11-24-trafford-mental-health-collaborative-group.webp.jpg
 image_alt: "Participants at the Trafford Mental Health Collaborative meeting on 24 November 2026"
 gallery:
-   - src: /assets/2026-11-24-trafford-mental-health-collaborative-sos.webp.jpg
+  - src: /assets/2026-11-24-trafford-mental-health-collaborative-sos.webp.jpg
     alt: "Smile Optimistic Studio CIC at the Trafford Mental Health Collaborative meeting, alongside the studio’s Hospital Joy Toolkit banner"
 ---
 
