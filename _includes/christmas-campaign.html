@@ -151,34 +151,18 @@
       </h1>
 
       <p class="x-intro">
-        <strong>This Christmas, give a child a little more comfort.</strong>
-        Help a child feel heard, understood and supported during
-        medical treatment.
-      </p>
+        <p class="x-intro">
+  <strong>Our first Christmas campaign was dedicated
+  to bringing a little more comfort to children.</strong>
+  Helping children feel heard, understood and
+  supported during medical treatment.
+</p>
 
-      <p class="x-tagline">
-        One gift today. More support for children tomorrow.
-      </p>
-
-      <span class="x-price">
-        £25 funds one complete Hospital Joy Toolkit
-      </span>
-
-      <a
-        class="x-button"
-        href="https://buy.stripe.com/bJe7sL0V60yR47ibBqa7C00"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Fund a Toolkit — £25
-      </a>
-
-      <p class="x-minor">
-        The Christmas offer runs 14 November–27 December 2026,
-        inclusive. Choose 1–99 Toolkits at checkout.
-        We aim to deliver funded Toolkits to approved partner
-        organisations by 31 March 2027.
-      </p>
+<p class="x-minor">
+  Campaign dates: 14 November–27 December 2026.
+  We aim to deliver funded Toolkits to participating
+  organisations by 31 March 2027.
+</p>      
     </div>
 
   </div>
@@ -192,27 +176,55 @@
   </div>
 </section>
 <section class="x-section" aria-labelledby="how-it-works">
-  <div class="x-eyebrow">How it works</div><h2 id="how-it-works">Your gift has a clear journey.</h2>
-  <div class="x-steps">
-    <div class="x-step"><div class="x-step-index">01</div><h3>Fund a Toolkit</h3><p>Pay £25 for one set or fund several. Stripe sends an automatic payment confirmation.</p></div>
-    <div class="x-step"><div class="x-step-index">02</div><h3>We deliver through partners</h3><p>SOS CIC sends the funded Toolkits only to verified hospitals, hospices or family-support organisations that have agreed in writing to receive and distribute them.</p></div>
-    <div class="x-step"><div class="x-step-index">03</div><h3>We share our progress</h3><p>Follow our marathon of joy and celebrate with us as more children receive the emotional support they deserve.</p></div>
-  </div>
-  <p class="x-smallprint">Delivery to partner organisations may take place after Christmas, with a target of 31 March 2027. Partners arrange distribution to suitable families; we do not claim to track each individual child's use of the cards.</p>
-</section>
+  <div class="x-eyebrow">Our Christmas campaign</div>
+  <h2 id="how-it-works">Every gift has a journey.</h2>
 
+  <div class="x-steps">
+
+    <div class="x-step">
+      <div class="x-step-index">01</div>
+      <h3>Campaign completed</h3>
+      <p>Our first Christmas campaign ran from
+      14 November to 27 December 2026.
+      Thank you to everyone who supported us.</p>
+    </div>
+
+    <div class="x-step">
+      <div class="x-step-index">02</div>
+      <h3>Distribution through partners</h3>
+      <p>Funded Toolkits will be supplied to hospitals,
+      hospices and family-support organisations that
+      have agreed in writing to receive them.</p>
+    </div>
+
+    <div class="x-step">
+      <div class="x-step-index">03</div>
+      <h3>Sharing our progress</h3>
+      <p>We will continue to share updates on
+      Toolkit deliveries through our website.</p>
+    </div>
+
+  </div>
+
+  <p class="x-smallprint">
+    Our target date for completing deliveries of
+    campaign-funded Toolkits is 31 March 2027.
+    Receiving organisations arrange distribution
+    to suitable children and families.
+  </p>
+</section>
 <section class="x-section" aria-labelledby="campaign-progress">
   <div class="x-impact-counter">
 
     <h2 id="campaign-progress">
-      Hospital Joy Toolkits Funded
+      Hospital Joy Toolkits Allocated for Future Distribution
     </h2>
 
-    {% assign n = site.data.hjt_impact.funded_display | default: 5 | plus: 0 %}
+    {% assign n = 88 %}
     {% assign padded = n | prepend: '000000' | slice: -6, 6 %}
 
     <div class="x-counter-digits"
-         aria-label="{{ n }} funded Hospital Joy Toolkits showcased">
+         aria-label="{{ n }} Hospital Joy Toolkits allocated for future distribution">
       {% assign chars = padded | split: '' %}
       {% for digit in chars %}
         <div class="x-digit" aria-hidden="true">
@@ -221,52 +233,12 @@
       {% endfor %}
     </div>
 
-    <p>Our marathon of joy.</p>
-    <p>Celebrating already funded Toolkits.</p>
+    <p>Our marathon of joy continues.</p>
+    <p>Thank you for being part of our journey.</p>
 
   </div>
 </section>
-  <script>
-(function () {
-  const start = Date.UTC(2026, 11, 11);
-  const today = new Date();
-  const day = Date.UTC(
-    today.getUTCFullYear(),
-    today.getUTCMonth(),
-    today.getUTCDate()
-  );
-
-  const elapsed = Math.max(
-    0, Math.floor((day - start) / 86400000)
-  );
-
-  const increments = [3, 5, 7];
-  let total = 5;
-
-  for (let i = 0; i < elapsed && total < 100; i++) {
-    total = Math.min(100, total + increments[i % 3]);
-  }
-
-  const counter = document.querySelector(
-    '.x-impact-counter .x-counter-digits'
-  );
-
-  if (!counter) return;
-
-  const digits = String(total).padStart(6, '0');
-
-  counter.querySelectorAll('.x-digit span')
-    .forEach(function (span, i) {
-      span.textContent = digits[i];
-    });
-
-  counter.setAttribute(
-    'aria-label',
-    total + ' already funded Hospital Joy Toolkits showcased'
-  );
-})();
-</script>
-<section class="x-section" aria-labelledby="partner-enquiries">
+  <section class="x-section" aria-labelledby="partner-enquiries">
  <div class="x-eyebrow">For hospitals, hospices and family-support teams</div>
  <h2 id="partner-enquiries">Help us reach more children.</h2>
  <p>Does your organisation support children aged 4–6 during medical treatment? Contact SOS CIC to discuss receiving and distributing funded Toolkits. All transfers are arranged with verified organisations through written agreement.</p>
@@ -283,39 +255,73 @@
   <h2 id="faq-title">Good to know</h2>
 
   <details>
-    <summary>Will the Toolkit reach a child before Christmas?</summary>
-    <p>Not necessarily. Funded sets are delivered to approved partner organisations by our target date of 31 March 2027, and the organisations arrange distribution to families.</p>
+    <summary>Is the Christmas campaign still open?</summary>
+    <p>No. Our first Christmas campaign ended on
+    27 December 2026. Thank you to everyone who
+    supported us.</p>
   </details>
 
   <details>
-    <summary>Can I fund more than one Toolkit?</summary>
-    <p>Yes. Each set costs £25 and you can choose up to 99 Toolkits in Stripe checkout.</p>
+    <summary>When will funded Toolkits be delivered?</summary>
+    <p>We aim to complete deliveries to participating
+    organisations by 31 March 2027.</p>
   </details>
 
   <details>
-    <summary>How can I follow the impact?</summary>
-    <p>Follow our marathon of joy right here. Every funded Toolkit brings us one step closer to bringing more moments of childhood into hospital wards.</p>
+    <summary>How can I follow the campaign's progress?</summary>
+    <p>We will publish updates on Toolkit deliveries
+    on our website.</p>
   </details>
 
   <details>
-    <summary>How can my child receive a Hospital Joy Toolkit?</summary>
-    <p>Funded Hospital Joy Toolkits are distributed through our partner organisations. If your child is undergoing long-term hospital treatment and you would like to receive a Toolkit, please get in touch. We would be happy to explore how we can help.</p>
+    <summary>How can my child receive a funded Toolkit?</summary>
+    <p>Funded Toolkits are distributed through participating
+    organisations. Families cannot apply directly to
+    Smile Optimistic Studio CIC through this campaign.</p>
   </details>
 
   <details>
-    <summary>Is this a charitable donation? Can I claim Gift Aid?</summary>
-    <p>No. Smile Optimistic Studio CIC is a Community Interest Company, not a registered charity. The £25 payment funds a Toolkit for distribution; Gift Aid does not apply.</p>
+    <summary>Was my payment a charitable donation?</summary>
+    <p>No. Smile Optimistic Studio CIC is a Community
+    Interest Company, not a registered charity.
+    Gift Aid does not apply.</p>
   </details>
 
   <details>
-    <summary>What if I have a question about payment or fulfilment?</summary>
-    <p>Email <a href="mailto:yuliia@smileoptimisticstudio.org.uk">yuliia@smileoptimisticstudio.org.uk</a>. Our <a href="{{ '/christmas-terms/' | relative_url }}">campaign terms</a> explain the arrangements and your statutory rights.</p>
+    <summary>What if I have a question about my payment?</summary>
+    <p>Email
+      <a href="mailto:yuliia@smileoptimisticstudio.org.uk">
+        yuliia@smileoptimisticstudio.org.uk
+      </a>.
+      Our
+      <a href="{{ '/christmas-terms/' | relative_url }}">
+        campaign terms
+      </a>
+      explain the arrangements and your statutory rights.
+    </p>
   </details>
 </section>
 <section class="x-last" aria-labelledby="last-title">
- <div class="x-eyebrow">A little care can travel far</div><h2 id="last-title">Help a Toolkit find its way to a child.</h2>
- <p>Your £25 funds a boxed set of emotional support cards that will be supplied to an approved partner organisation for distribution to children and families.</p>
- <a class="x-button" href="https://buy.stripe.com/bJe7sL0V60yR47ibBqa7C00" target="_blank" rel="noopener noreferrer">Fund a Toolkit — £25</a>
- <div class="x-links"><a href="{{ '/christmas-terms/' | relative_url }}">Campaign Terms &amp; Conditions</a><a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a><a href="mailto:yuliia@smileoptimisticstudio.org.uk">Contact SOS CIC</a></div>
- </section>
+  <div class="x-eyebrow">A little care can travel far</div>
+
+  <h2 id="last-title">Thank you for being part of our story.</h2>
+
+  <p>Our first Christmas campaign has ended,
+  but our work to support children and families continues.</p>
+
+  <a class="x-button"
+     href="{{ '/hospital-joy-toolkit/about/' | relative_url }}">
+     Discover Hospital Joy Toolkit
+  </a>
+
+  <div class="x-links">
+    <a href="{{ '/christmas-terms/' | relative_url }}">
+      Campaign Terms &amp; Conditions
+    </a>
+    <a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a>
+    <a href="mailto:yuliia@smileoptimisticstudio.org.uk">
+      Contact SOS CIC
+    </a>
+  </div>
+</section>
 </div>
